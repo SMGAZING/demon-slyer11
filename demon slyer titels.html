@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Titles</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Orbitron Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Orbitron', 'Inter', Arial, sans-serif;
+            background: linear-gradient(135deg, #0f2027 0%, #2c5364 100%);
+            min-height: 100vh;
+        }
+        .futuristic-glow {
+            box-shadow: 0 0 30px 5px #00ffe7, 0 0 60px 10px #1a2980;
+            border: 2px solid #00ffe7;
+            background: rgba(20, 30, 48, 0.95);
+            position: relative;
+            overflow: hidden;
+        }
+        .futuristic-glow::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: conic-gradient(from 90deg, #00ffe7, #1a2980, #00ffe7 100%);
+            filter: blur(60px);
+            opacity: 0.3;
+            z-index: 0;
+            animation: rotate 6s linear infinite;
+        }
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .futuristic-title {
+            color: #00ffe7;
+            text-shadow: 0 0 10px #00ffe7, 0 0 20px #1a2980;
+            letter-spacing: 2px;
+        }
+        .futuristic-desc {
+            color: #b2fefa;
+            text-shadow: 0 0 6px #00ffe7;
+        }
+        .futuristic-offer {
+            color: #fff;
+            text-shadow: 0 0 8px #00ffe7, 0 0 16px #1a2980;
+        }
+        .futuristic-offer-desc {
+            color: #b2fefa;
+            text-shadow: 0 0 4px #00ffe7;
+        }
+    </style>
+    <!-- Futuristic Back Button -->
+    <div class="futuristic-back">
+        <a href="demon slyer.html" >← BACK</a>
+    </div>
+
+    <style>
+        .futuristic-back {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+        }
+
+        .futuristic-back a {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #000;
+            color: #0ff;
+            border: 2px solid #0ff;
+            text-decoration: none;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.2em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            box-shadow: 0 0 10px #0ff;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .futuristic-back a:hover {
+            background-color: #0ff;
+            color: #000;
+            box-shadow: 0 0 20px #0ff, 0 0 30px #0ff, 0 0 40px #0ff;
+            transform: scale(1.05);
+        }
+    </style>
+    
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen p-4">
+    <!-- Futuristic Golden Container -->
+    <div class="futuristic-glow p-8 rounded-2xl shadow-2xl text-center max-w-md w-full mb-8">
+        <h1 class="text-4xl font-bold futuristic-title mb-4">Title 1</h1>
+        <p class="text-xl futuristic-desc">
+            First one to buy two buildings at once
+        </p>
+    </div>
+    <!-- Futuristic Blue Offer Container -->
+    <div class="futuristic-glow p-8 rounded-2xl shadow-2xl text-center max-w-md w-full">
+        <h1 class="text-3xl font-bold futuristic-offer mb-4">The Bounce Offer (for Title 1)</h1>
+        <p class="text-lg futuristic-offer-desc">
+            A house for only 10 points
+        </p>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <div class="futuristic-glow p-8 rounded-2xl shadow-2xl text-center max-w-md w-full mb-8">
+        <h1 class="text-4xl font-bold futuristic-title mb-4">Title 2</h1>
+        <p class="text-xl futuristic-desc">
+          Bar Founder  
+        </p>
+    </div>
+    <!-- Futuristic Blue Offer Container -->
+    <div class="futuristic-glow p-8 rounded-2xl shadow-2xl text-center max-w-md w-full">
+        <h1 class="text-3xl font-bold futuristic-offer mb-4">The Bounce Offer (for Title 2)</h1>
+        <p class="text-lg futuristic-offer-desc">
+           recive 50 points  
+        </p>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <div class="futuristic-glow p-8 rounded-2xl shadow-2xl text-center max-w-md w-full mb-8">
+        <h1 class="text-4xl font-bold futuristic-title mb-4">Title 3</h1>
+        <p class="text-xl futuristic-desc">
+            century of people   
+        </p>
+    </div>
+    <!-- Futuristic Blue Offer Container -->
+    <div class="futuristic-glow p-8 rounded-2xl shadow-2xl text-center max-w-md w-full">
+        <h1 class="text-3xl font-bold futuristic-offer mb-4">The Bounce Offer (for Title 3)</h1>
+        <p class="text-lg futuristic-offer-desc">
+            plus 3 city blocks
+        </p>
+    </div>
+      <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <div class="futuristic-glow p-8 rounded-2xl shadow-2xl text-center max-w-md w-full mb-8">
+        <h1 class="text-4xl font-bold futuristic-title mb-4">Title 4</h1>
+        <p class="text-xl futuristic-desc">
+          2nd  century of people   
+        </p>
+    </div>
+    <!-- Futuristic Blue Offer Container -->
+    <div class="futuristic-glow p-8 rounded-2xl shadow-2xl text-center max-w-md w-full">
+        <h1 class="text-3xl font-bold futuristic-offer mb-4">The Bounce Offer (for Title 4)</h1>
+        <p class="text-lg futuristic-offer-desc">
+            plus 6 city blocks
+        </p>
+    </div>
+     <br>
+    <br>
+    <br>
+    <br>
+    <div class="futuristic-glow p-8 rounded-2xl shadow-2xl text-center max-w-md w-full mb-8">
+        <h1 class="text-4xl font-bold futuristic-title mb-4">Title 5</h1>
+        <p class="text-xl futuristic-desc">
+          champoin holder   
+        </p>
+    </div>
+    <!-- Futuristic Blue Offer Container -->
+    <div class="futuristic-glow p-8 rounded-2xl shadow-2xl text-center max-w-md w-full">
+        <h1 class="text-3xl font-bold futuristic-offer mb-4">The Bounce Offer (for Title 5)</h1>
+        <p class="text-lg futuristic-offer-desc">
+            a clue finder
+        </p>
+    </div>
+    <br>
+    <br>
+    <br>
+     <div class="futuristic-glow p-8 rounded-2xl shadow-2xl text-center max-w-md w-full mb-8">
+        <h1 class="text-4xl font-bold futuristic-title mb-4">Title 6</h1>
+        <p class="text-xl futuristic-desc">
+          The Manager   
+        </p>
+    </div>
+    <!-- Futuristic Blue Offer Container -->
+    <div class="futuristic-glow p-8 rounded-2xl shadow-2xl text-center max-w-md w-full">
+        <h1 class="text-3xl font-bold futuristic-offer mb-4">The Bounce Offer (for Title 6)</h1>
+        <p class="text-lg futuristic-offer-desc">
+            4 house (tell mentor)
+        </p>
+    </div>
+      
+    </div>
+     
+</body>
+</html>

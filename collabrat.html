@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Data List</title>
+    <style>
+        body {
+            background-color: #0a192f;
+            color: #48d3ff;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .list-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .person-card {
+            background-color: rgba(72, 211, 255, 0.05);
+            border: 1px solid #48d3ff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 0 25px #48d3ff;
+            backdrop-filter: blur(5px);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            text-align: center;
+            width: 100%;
+        }
+
+        .person-card:hover {
+            transform: scale(1.01);
+            box-shadow: 0 0 40px #48d3ff, 0 0 80px #48d3ff;
+        }
+
+        .person-card h3 {
+            margin-top: 0;
+            font-size: 2.5em;
+            text-shadow: 0 0 15px #48d3ff;
+        }
+
+        .person-card p {
+            margin: 15px 0;
+            font-size: 1.5em;
+        }
+
+        .meet-btn {
+            background-color: transparent;
+            border: 2px solid #48d3ff;
+            color: #48d3ff;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            font-family: 'Courier New', Courier, monospace;
+            cursor: pointer;
+            border-radius: 50px;
+            box-shadow: 0 0 15px #48d3ff;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+            text-decoration: none; /* Removes the default underline from a link */
+            display: inline-block; /* Allows padding and other box model properties to work correctly */
+        }
+
+        .meet-btn:hover {
+            background-color: #48d3ff;
+            color: #0a192f;
+            box-shadow: 0 0 25px #48d3ff, 0 0 50px #48d3ff;
+        }
+        #a{
+          color: red;
+        }
+
+        /* Futuristic Back Button Styles */
+        .futuristic-back {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+        }
+
+        .futuristic-back a {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #000;
+            color: #48d3ff;
+            border: 2px solid #48d3ff;
+            text-decoration: none;
+            font-family: 'Courier New', Courier, monospace; /* Using Courier New as it's already in use */
+            font-size: 1.2em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            box-shadow: 0 0 10px #48d3ff;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .futuristic-back a:hover {
+            background-color: #48d3ff;
+            color: #0a192f;
+            box-shadow: 0 0 20px #48d3ff, 0 0 30px #48d3ff, 0 0 40px #48d3ff;
+            transform: scale(1.05);
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Futuristic Back Button -->
+    <div class="futuristic-back">
+        <a href="#" onclick="history.back(); return false;">← BACK</a>
+    </div>
+
+    <div class="list-container">
+        <div class="person-card">
+            <h3>John</h3>
+            <p>Business: 98% trusted</p>
+            <p>Collaboration: 69</p>
+            <a href="meet.html" class="meet-btn">Meet John</a>
+        </div>
+        <div class="person-card">
+            <h3>Jane</h3>
+            <p>Business: 75% trusted</p>
+            <p>Collaboration: 85</p>
+            <a href="meet.html" class="meet-btn">Meet Jane</a>
+        </div>
+        <div class="person-card">
+            <h3>Mike</h3>
+            <p>Business: 90% trusted</p>
+            <p>Collaboration: 72</p>
+            <a href="meet.html" class="meet-btn">Meet Mike</a>
+        </div>
+        <div class="person-card">
+            <h3>Emily</h3>
+            <p>Business: 88% trusted</p>
+            <p>Collaboration: 91</p>
+            <a href="meet.html" class="meet-btn">Meet Emily</a>
+        </div>
+        <div class="person-card">
+            <h3>Robert</h3>
+            <p>Business: 65% trusted</p>
+            <p>Collaboration: 55</p>
+            <a href="meet.html" class="meet-btn">Meet Robert</a>
+        </div>
+        <div class="person-card">
+            <h3>Sarah</h3>
+            <p>Business: 95% trusted</p>
+            <p>Collaboration: 78</p>
+            <a href="meet.html" class="meet-btn">Meet Sarah</a>
+        </div>
+        <div class="person-card">
+            <h3>David</h3>
+            <p>Business: 70% trusted</p>
+            <p>Collaboration: 62</p>
+            <a href="meet.html" class="meet-btn">Meet David</a>
+        </div>
+        <div class="person-card">
+            <h3>Chris</h3>
+            <p>Business: 80% trusted</p>
+            <p>Collaboration: 80</p>
+            <a href="meet.html" class="meet-btn">Meet Chris</a>
+        </div>
+        <div class="person-card">
+            <h3>Jessica</h3>
+            <p>Business: 82% trusted</p>
+            <p>Collaboration: 75</p>
+            <a href="meet.html" class="meet-btn">Meet Jessica</a>
+        </div>
+        <div class="person-card">
+            <h3>Kevin</h3>
+            <p>Business: 78% trusted</p>
+            <p>Collaboration: 68</p>
+            <a href="meet.html" class="meet-btn">Meet Kevin</a>
+        </div>
+        <div class="person-card">
+            <h3>Laura</h3>
+            <p>Business: 85% trusted</p>
+            <p>Collaboration: 92</p>
+            <a href="meet.html" class="meet-btn">Meet Laura</a>
+        </div>
+        <div class="person-card">
+            <h3>Mark</h3>
+            <p>Business: 67% trusted</p>
+            <p>Collaboration: 59</p>
+            <a href="meet.html" class="meet-btn">Meet Mark</a>
+        </div>
+        <div class="person-card">
+            <h3>Lisa</h3>
+            <p>Business: 91% trusted</p>
+            <p>Collaboration: 84</p>
+            <a href="meet.html" class="meet-btn">Meet Lisa</a>
+        </div>
+        <div class="person-card">
+            <h3>Brian</h3>
+            <p>Business: 73% trusted</p>
+            <p>Collaboration: 66</p>
+            <a href="meet.html" class="meet-btn">Meet Brian</a>
+        </div>
+        <div class="person-card">
+            <h3>Amanda</h3>
+            <p>Business: 94% trusted</p>
+            <p>Collaboration: 89</p>
+            <a href="meet.html" class="meet-btn">Meet Amanda</a>
+        </div>
+        <div class="person-card">
+            <h3>Steven</h3>
+            <p>Business: 60% trusted</p>
+            <p>Collaboration: 50</p>
+            <a href="meet.html" class="meet-btn">Meet Steven</a>
+        </div>
+        <div class="person-card" >
+            <h3>Karen</h3>
+            <p>Business: 96% trusted</p>
+            <p>Collaboration: 95</p>
+            <a href="meet.html" class="meet-btn" id="a">Collabrated</a>
+        </div>
+        <div class="person-card">
+            <h3>Paul</h3>
+            <p>Business: 79% trusted</p>
+            <p>Collaboration: 71</p>
+            <a href="meet.html" class="meet-btn">Meet Paul</a>
+        </div>
+        <div class="person-card">
+            <h3>Rachel</h3>
+            <p>Business: 87% trusted</p>
+            <p>Collaboration: 83</p>
+            <a href="meet.html" class="meet-btn">Meet Rachel</a>
+        </div>
+        <div class="person-card">
+            <h3>Eric</h3>
+            <p>Business: 81% trusted</p>
+            <p>Collaboration: 77</p>
+            <a href="meet.html" class="meet-btn">Meet Eric</a>
+        </div>
+    </div>
+</body>
+</html>
